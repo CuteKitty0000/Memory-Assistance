@@ -5,7 +5,7 @@
 <img src="https://img.shields.io/badge/Category-Software-blue?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Offline-Ready-success?style=for-the-badge&logo=wifi-off&logoColor=white" />
 
-# 🧠 Smriti — AI Cognitive Gaming & Memory Assistance Platform
+# 🧠 AI Cognitive Gaming & Memory Assistance Platform
 
 ### *AI-Based Cognitive Gaming and Memory Assistance Platform for Elderly Dementia Patients in North Eastern Region (NER)*
 
